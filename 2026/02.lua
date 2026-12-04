@@ -77,11 +77,11 @@ for _, k in ipairs(ordered_counts) do
     for r = 1, Num_counts[k] do table.insert(new_instructions, k) end
 end
 
-print("New instructions: " .. table.concat(new_instructions, ""))
+-- print("New instructions: " .. table.concat(new_instructions, ""))
 
 for _, inst in ipairs(new_instructions) do
     local dist = Lookup[cur_pos .. inst]
-    print("Moving " .. cur_pos .. " to " .. inst .. " distance " .. dist)
+    -- print("Moving " .. cur_pos .. " to " .. inst .. " distance " .. dist)
     part2_result = part2_result + dist
     cur_pos = inst
 end
